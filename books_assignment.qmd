@@ -1,0 +1,7 @@
+---
+title: "books_assignment.qmd"
+format: html
+editor: visual
+---
+
+## \`\`\`{r} library(rvest) library(jsonlite) library(dplyr) \`\`\` \## Load HTML Data  \`\`\`{r} html_page \<- read_html("books.html")  html_table \<- html_page \|\>   html_table()  html_df \<- html_table\[\[1\]\]  html_df \`\`\`  \## Load JSON Data  \`\`\`{r} json_df \<- fromJSON("books.json")  json_df \`\`\`  \## Compare the Data Frames  \`\`\`{r} all.equal(html_df, json_df) \`\`\`  \## Conclusion  Both the HTML and JSON files were successfully loaded into R as data frames.   The comparison step checks whether both datasets contain identical information.

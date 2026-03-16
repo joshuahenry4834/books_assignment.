@@ -1,0 +1,30 @@
+---
+title: "books.json"
+author: "Joshua Henry"
+date: "2026-03-16"
+output: html_document
+---
+
+[
+  {
+    "title": "Introduction to Statistical Learning",
+    "authors": "Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",
+    "year": 2013,
+    "publisher": "Springer",
+    "genre": "Statistics"
+  },
+  {
+    "title": "R for Data Science",
+    "authors": "Hadley Wickham, Garrett Grolemund",
+    "year": 2017,
+    "publisher": "O'Reilly",
+    "genre": "Data Science"
+  },
+  {
+    "title": "Practical Statistics for Data Scientists",
+    "authors": "Peter Bruce, Andrew Bruce",
+    "year": 2017,
+    "publisher": "O'Reilly",
+    "genre": "Statistics"
+  }
+]
